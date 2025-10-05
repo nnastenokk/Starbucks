@@ -601,7 +601,7 @@ a:hover, button:hover{
     grid-auto-rows: 260px;
     grid-template-columns: 1fr 0.5fr 0.5fr 1fr;
     grid-template-areas: "price price kitchen kitchen"
-                         "free social social choose";
+                            "free social social choose";
     gap: 25px;
     position: relative;
 }
@@ -786,7 +786,7 @@ a:hover, button:hover{
 
     transform: translate(-50%, -50%);
 
-    background-image: url("./images/icons/Star.svg");
+    background-image: url("./images/icons/star.svg");
     background-size: contain;
     background-position: center;
     background-repeat: no-repeat;
