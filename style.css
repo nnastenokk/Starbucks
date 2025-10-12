@@ -269,8 +269,6 @@ a:hover, button:hover{
 
 .benefits {
     margin-top: 110px;
-    padding-left: 20px;
-    padding-right: 20px;
 }
 
 .benefits__container {
@@ -285,6 +283,7 @@ a:hover, button:hover{
 
     background: linear-gradient(230deg, #fff 3.94%, #e5e5e5 64.08%, #fbfbfb 88.62%);
     border-radius: 46px;
+    flex-wrap: wrap;
 }
 
 .benefits__container::before {
@@ -499,8 +498,9 @@ a:hover, button:hover{
 
 .product__cards {
     display: flex;
-    gap: 30px;
-    justify-content: space-between;
+    gap: 50px;
+    justify-content: center;
+    flex-wrap: wrap;
 }
 
 .card {
@@ -620,7 +620,7 @@ a:hover, button:hover{
     line-height: 109%;
     text-transform: uppercase;
     margin-bottom: 50px;
-    width: 294px;
+    max-width: 294px;
 }
 
 .event__btn {
@@ -704,7 +704,6 @@ a:hover, button:hover{
     left: 20%;
     top: 220px;
     z-index: -5;
-    display: block;
     width: 140px;
     height: 140px;
     border-radius: 100%;
@@ -803,7 +802,6 @@ a:hover, button:hover{
     left: -30px;
     top: 20px;
     z-index: -5;
-    display: block;
     width: 140px;
     height: 140px;
     border-radius: 100%;
@@ -812,7 +810,7 @@ a:hover, button:hover{
 }
 
 .contacts__img-wrapper::after {
-content: "";
+    content: "";
     width: 884px;
     height: 786px;
     z-index: -15;
@@ -857,10 +855,6 @@ content: "";
 .footer__list {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    gap: 82px;
-    margin-right: 200px;
-    margin-left: 200px;
-
 }
 
 .footer .footer__title {
@@ -893,3 +887,166 @@ content: "";
 .footer__up-link-img{
     height: 35px;
 }
+
+@media (max-width:1140px){
+    .header__link + .header__link {
+        margin-left: 50px;
+    }
+
+    .benefits__container::after{
+        left: 50px;
+    }
+
+    .benefits__container {
+        max-width: 856px;
+    }
+
+    .welcome__img-wrapper{
+        padding-right: 0;
+    }
+
+    .events__inner-wrapper{
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:"price price"
+                            "free social" 
+                            "kitchen choose";
+    }
+
+    .footer__list{
+        padding-left: 50px;
+    }
+}
+
+@media (max-width:1000px){
+    .welcome__img{
+        width: 280px;
+    }
+
+    .welcome .container{
+        flex-direction: column-reverse;
+        gap: 50px;
+    }
+
+    .welcome__img-wrapper::before{
+        width: 540px;
+        height: 540px;
+        position: absolute;
+        right: -167px;
+        bottom: -171px;
+    }
+
+    .welcome__img-wrapper::after {
+        position: absolute;
+        right: -51px;
+        bottom: 30px;
+    }
+
+    .benefits__container {
+        max-width: 712px;
+    }
+
+    .history{
+        align-items: center;
+    }
+
+    .history .container{
+        flex-direction: column;
+        align-items: center;
+        gap: 60px;
+    }
+    
+    .history__img{
+        width: 450px;
+        height: 400px;
+        object-fit: cover;
+    }
+
+    .history__text::before{
+        right: -255px;
+    }
+
+    .text-row{
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .contacts__img-wrapper::after {
+        content: "";
+        width: 884px;
+        height: 786px;
+        z-index: -15;
+        position: absolute;
+        right: -56px;
+    }    
+    .footer__list{
+        gap: 50px;
+        padding: 0 50px;
+    }
+
+    .footer__nav{
+        max-width: 938px;
+    }
+}
+
+@media (max-width:850px){
+    .header__link + .header__link {
+        margin-left: 10px;
+    }
+    .contacts{
+        text-align: center;
+    }
+
+    .contacts .container{
+        flex-direction: column-reverse;
+        align-items: center;
+        gap: 50px;
+    }
+
+    .contacts__img{
+        width: 450px;
+        height: 340px;
+        object-fit: cover;
+    }  
+
+    .contacts__img-inner-wrapper::after{
+        left: auto;
+        right: -216px;
+        top: 0;
+    }
+
+    .contacts__img-wrapper::after{
+        right: -163px;
+        top: -50px;
+    }
+
+    .footer__logo{
+        height: 50px;
+    }
+
+    .footer__list{
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 2fr 3fr;
+        padding: 100px 0;
+        gap: 50px;
+    }
+}
+
+/* @media (max-width:885px){
+    body{
+        font-size: 14px;
+    }
+    .header{
+        padding: 35px 0;
+    }
+    .header__logo{
+        font-size: 22px;
+    }
+    .header .container{
+        gap: 30px;
+        justify-content: space-between;
+    }
+
+    .welcome__img{
+        width: 250px;
+    }
+} */
