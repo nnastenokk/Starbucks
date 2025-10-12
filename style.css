@@ -17,6 +17,7 @@ body{
     font-size: 20px;
     line-height: 163%;
     letter-spacing: -0.02em;
+    overflow-x: hidden;
     
 }
 
@@ -1187,7 +1188,7 @@ a:hover, button:hover{
     .history__text::before {
         width: 633px;
         height: 734px;
-        left: -102px;
+        left: -152px;
     }
 
     .product{
@@ -1295,15 +1296,8 @@ a:hover, button:hover{
     }
 
     .contacts__img-wrapper::after {
-        right: -161px;
+        right: -52px;
         top: -50px;
-    }
-
-    .contacts__img-inner-wrapper::after {
-        width: 200px;
-        height: 200px;
-        font-size: 28px;
-        right: -210px;
     }
 
     .contacts__title{
@@ -1362,6 +1356,18 @@ a:hover, button:hover{
 
     .history__link, .events__link{
         display: none;
+    }
+
+    .history__text::before {
+        width: 583px;
+        height: 734px;
+        left: -152px;
+    }
+
+    .events__inner-wrapper::before {
+
+        width: 803px;
+        height: 761px;
     }
     
     .footer__list {
