@@ -2,6 +2,7 @@
 
 *{
     box-sizing: border-box;
+
 }
 
 html{
@@ -17,8 +18,8 @@ body{
     font-size: 20px;
     line-height: 163%;
     letter-spacing: -0.02em;
-    overflow-x: hidden;
-    
+    overflow-x: clip;
+    position: relative;
 }
 
 img{
@@ -829,7 +830,7 @@ a:hover, button:hover{
     background-color: #0b0c0d;
     padding: 40px 0;
     margin-top: 100px;
-
+    width: auto;
 }
 
 .footer a{
@@ -899,7 +900,7 @@ a:hover, button:hover{
     }
 
     .benefits__container {
-        max-width: 856px;
+        max-width: 100%;
     }
 
     .welcome__img-wrapper{
@@ -1296,8 +1297,7 @@ a:hover, button:hover{
     }
 
     .contacts__img-wrapper::after {
-        right: -52px;
-        top: -50px;
+        display: none;
     }
 
     .contacts__title{
@@ -1377,7 +1377,7 @@ a:hover, button:hover{
     }
 }
 
-@media (max-width:400px){
+@media (max-width:360px){
     .text-row__desc{
         width: auto;
         max-width: 340px;
@@ -1399,6 +1399,7 @@ a:hover, button:hover{
     }
 
     .footer{
+        overflow-x: clip;
         margin-top: 0;
     }
 
