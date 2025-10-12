@@ -1189,7 +1189,7 @@ a:hover, button:hover{
     .history__text::before {
         width: 633px;
         height: 734px;
-        left: -152px;
+        left: -102px;
     }
 
     .product{
@@ -1298,6 +1298,15 @@ a:hover, button:hover{
 
     .contacts__img-wrapper::after {
         display: none;
+        right: -161px;
+        top: -50px;
+    }
+
+    .contacts__img-inner-wrapper::after {
+        width: 200px;
+        height: 200px;
+        font-size: 22px;
+        right: -210px;
     }
 
     .contacts__title{
@@ -1357,18 +1366,6 @@ a:hover, button:hover{
     .history__link, .events__link{
         display: none;
     }
-
-    .history__text::before {
-        width: 583px;
-        height: 734px;
-        left: -152px;
-    }
-
-    .events__inner-wrapper::before {
-
-        width: 803px;
-        height: 761px;
-    }
     
     .footer__list {
         grid-template-columns: 1fr 1fr;
@@ -1390,7 +1387,7 @@ a:hover, button:hover{
     }
 
     .contacts__img{
-        width: 340px;
+        width: 244px;
         height: 227px;
     }
 
